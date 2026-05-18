@@ -1,0 +1,31 @@
+{
+  "name": "11111111111",
+  "version": "0.1.0",
+  "framework": null,
+  "primaryLanguage": null,
+  "lifecycle": {
+    "test": {
+      "command": null,
+      "timeout": 300
+    },
+    "preSave": {
+      "runTests": false
+    }
+  },
+  "ci": {
+    "detected": true,
+    "workflowPath": ".github/workflows/forge-ci.yml",
+    "forgeGenerated": true,
+    "template": "docs-only",
+    "autoMergeOnPublish": true,
+    "mergeMethod": "squash",
+    "skipCi": true,
+    "skipReason": "Documentation-only project"
+  },
+  "versionControl": {
+    "defaultBranch": "main",
+    "stagingBranch": "staging",
+    "workingBranchPrefix": "forge/"
+  },
+  "ai": null
+}

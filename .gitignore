@@ -1,0 +1,26 @@
+# === FORGE Generated .gitignore ===
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE/Editor
+.idea/
+.vscode/
+*.sublime-*
+.project
+.settings/
+
+# Environment
+.env
+.env.local
+.env.*.local
+*.env
+
+# Common build outputs
+dist/
+build/
+out/
